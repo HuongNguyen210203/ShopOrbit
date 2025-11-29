@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ShopOrbit.Application/1.0.0": {
+        "dependencies": {
+          "ShopOrbit.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ShopOrbit.Application.dll": {}
+        }
+      },
+      "ShopOrbit.Domain/1.0.0": {
+        "runtime": {
+          "ShopOrbit.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ShopOrbit.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ShopOrbit.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

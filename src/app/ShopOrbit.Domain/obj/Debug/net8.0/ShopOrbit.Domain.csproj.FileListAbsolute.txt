@@ -1,0 +1,11 @@
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/bin/Debug/net8.0/ShopOrbit.Domain.deps.json
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/bin/Debug/net8.0/ShopOrbit.Domain.dll
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/bin/Debug/net8.0/ShopOrbit.Domain.pdb
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/ShopOrbit.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/ShopOrbit.Domain.AssemblyInfoInputs.cache
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/ShopOrbit.Domain.AssemblyInfo.cs
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/ShopOrbit.Domain.csproj.CoreCompileInputs.cache
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/ShopOrbit.Domain.dll
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/refint/ShopOrbit.Domain.dll
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/ShopOrbit.Domain.pdb
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Domain/obj/Debug/net8.0/ref/ShopOrbit.Domain.dll

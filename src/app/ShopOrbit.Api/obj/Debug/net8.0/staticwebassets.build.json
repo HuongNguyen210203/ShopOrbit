@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "7Zfa+5eqSeHuPJiAJs3p7bu1Q8DbDqhnhUbrwx2oX9w=",
+  "Source": "ShopOrbit.Api",
+  "BasePath": "_content/ShopOrbit.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
