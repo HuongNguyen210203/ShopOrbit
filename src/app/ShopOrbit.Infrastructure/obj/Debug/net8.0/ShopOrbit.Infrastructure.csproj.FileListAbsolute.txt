@@ -17,3 +17,4 @@
 /Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Infrastructure/obj/Debug/net8.0/ShopOrbit.Infrastructure.genruntimeconfig.cache
 /Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Infrastructure/bin/Debug/net8.0/ShopOrbit.Application.dll
 /Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Infrastructure/bin/Debug/net8.0/ShopOrbit.Application.pdb
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Infrastructure/obj/Debug/net8.0/ShopOrbit.Infrastructure.sourcelink.json

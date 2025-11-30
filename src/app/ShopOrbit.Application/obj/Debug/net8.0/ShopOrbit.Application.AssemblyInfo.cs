@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShopOrbit.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+687ba1bc0d069153ad6c6af4fd3b15cbf7da8006")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShopOrbit.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShopOrbit.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

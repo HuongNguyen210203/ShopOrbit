@@ -13,3 +13,4 @@
 /Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Application/obj/Debug/net8.0/refint/ShopOrbit.Application.dll
 /Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Application/obj/Debug/net8.0/ShopOrbit.Application.pdb
 /Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Application/obj/Debug/net8.0/ref/ShopOrbit.Application.dll
+/Users/huongnguyen/RiderProjects/ShopOrbit/src/app/ShopOrbit.Application/obj/Debug/net8.0/ShopOrbit.Application.sourcelink.json
